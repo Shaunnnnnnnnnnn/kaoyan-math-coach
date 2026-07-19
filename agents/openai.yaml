@@ -1,0 +1,4 @@
+interface:
+  display_name: "考研数学教练"
+  short_description: "考研数学解题、错题复盘、复习规划、模考分析和真题题型归纳助手"
+  default_prompt: "Use $kaoyan-math-coach to analyze this 考研数学题, diagnose mistakes, and build a focused review plan."
